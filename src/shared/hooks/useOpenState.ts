@@ -1,4 +1,4 @@
-import { useState, useRef } from "react";
+import { useState } from "react";
 
 export const useOpenState = () => {
   const [isOpen, setIsOpen] = useState(false);

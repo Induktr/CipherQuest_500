@@ -1,4 +1,4 @@
-import type { Component, DetailsHTMLAttributes, HTMLAttributes, PropsWithoutRef, ReactNode, Ref, RefAttributes, RefObject } from "react";
+import type { Component, DetailsHTMLAttributes, HTMLAttributes, InputHTMLAttributes, ReactNode } from "react";
 
 export type AudioProps = {
     src: string;
@@ -33,7 +33,7 @@ export interface InputProps extends Partial<Omit<HTMLInputElement, "children">> 
     children: ReactNode;
 }
 
-export interface AnnBarProps extends Partial<Omit<HTMLInputElement, "children">> {
+export interface AnnBarProps extends Partial<Omit<DetailsHTMLAttributes<HTMLDivElement>, "children">> {
     className: string;
     children: ReactNode;
 }

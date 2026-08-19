@@ -5,13 +5,11 @@ import '../../../index.css';
 export const Button: FC<Partial<ButtonProps>> = ({
   className,
   children,
-  type,
   ...props
 }) => {
   return (
     <button
       className={className}
-      type={type}
       {...props}
       >
         {children}

@@ -5,7 +5,7 @@ import Button from "./Button";
 import { Volume2, VolumeX } from "lucide-react";
 
 import type { AudioButtonProps } from "../../types/standart";
-import { useSoundSettings, SoundProvider } from "../../provider/SoundProvider";
+import { useSoundSettings } from "../../provider/SoundProvider";
 
 export const SoundButton: FC<Partial<AudioButtonProps>> = ({ children, className }) => {
   const { isMuted, toggleMute } = useSoundSettings();

@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router';
 import { useSound } from '../shared/hooks/useSound';
-import { useOpenState } from '../shared/hooks/useOpenState';
 import { useCopy } from '../shared/hooks/useCopy';
 
 import Eyebrow from '../shared/ui/Text/Eyebrow';
@@ -12,10 +11,9 @@ import { Card } from '../widgets/Card/Card';
 import { Footer } from '../widgets/Footer/Footer';
 import { SoundButton } from '../shared/ui/Button/SoundButton';
 import { Modal } from '../shared/ui/Modal/Modal';
-import { ModalNav } from '../shared/ui/Modal/ModalNav';
 import { Tabs } from '../widgets/Tabs/Tabs';
 
-import { Check, KeyRound, Terminal, Activity, Zap, Send, ShieldAlert, ShieldCheck, X, SendIcon, QrCodeIcon, Car, PhoneIcon, Phone, LucidePhone, PhoneIncoming, Smartphone, Copy, Link, Link2Icon, LinkIcon, Link2, LucideExternalLink, ExternalLink, MenuIcon } from 'lucide-react';
+import { Check, KeyRound, Terminal, Activity, Zap, Send, ShieldAlert, ShieldCheck, X, SendIcon, QrCodeIcon, Smartphone, Copy, ExternalLink, MenuIcon } from 'lucide-react';
 
 import type { TabType, ModalType } from '../shared/types/standart';
 
