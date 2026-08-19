@@ -1,4 +1,4 @@
-import type { Component, DetailsHTMLAttributes, HTMLAttributes, InputHTMLAttributes, ReactNode } from "react";
+import type { Component, DetailsHTMLAttributes, HTMLAttributes, ReactNode } from "react";
 
 export type AudioProps = {
     src: string;
