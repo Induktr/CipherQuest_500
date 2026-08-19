@@ -1,0 +1,47 @@
+.tabs-con {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 24px 0px;
+    background-color: #0e141e;
+}
+
+.tabs-con__btn {
+    display: inline-flex;
+    padding: 10px 16px;
+    gap: 5px;
+    font-size: 12px;
+    font-family: var(--font-mono);
+    color: var(--secondary-foreground);
+    transition: 150ms;
+}
+
+.tabs-con__btn:hover {
+    color: var(--primary-foreground);
+    transition: 150ms;
+}
+
+.tabs-con__btn.active {
+    border-bottom: 2px solid var(--accent-gold);
+    color: var(--accent-gold);
+    transition: 150ms;
+}
+
+.tabs-con__btn.active.green {
+    border-bottom: 2px solid var(--color-cyber-emerald);
+    color: var(--color-cyber-emerald);
+}
+
+@media (width < 365px) {
+    .tabs-con {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media (width < 230px) {
+    .tabs-con p {
+        display: none
+    }
+}
