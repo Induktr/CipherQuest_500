@@ -365,11 +365,11 @@ export const Home = () => {
               <ul className="undered-list-secrets mb-md">
                 <li className='flex-row-v3'>
                   <span className='mark-sec-muted font-display'>Клавіатура (Desktop):</span>
-                  <span className='mark-accent font-display'>{isEvent ? "Комбінація клавіш CTRL+SHIFT" : "[ СЕКРЕТНИЙ ШОРТКАТ ]"}</span>
+                  <span className='mark-accent font-display'>{triggerType === "keyboard" ? "Комбінація клавіш CTRL+SHIFT" : "[ СЕКРЕТНИЙ ШОРТКАТ ]"}</span>
                 </li>
                 <li className='flex-row-v3'>
                   <span className='mark-sec-muted font-display'>Мобільний тригер:</span>
-                  <span className='mark-yellow t-sm-v3 font-display'>{isEvent ? "Потрійне натискання на елемент" : "[ СЕКРЕТНИЙ ЖЕСТ ]"}</span>
+                  <span className='mark-yellow t-sm-v3 font-display'>{triggerType === "touch" ? "Потрійне натискання на елемент" : "[ СЕКРЕТНИЙ ЖЕСТ ]"}</span>
                 </li>
                 <li className='flex-row-v3'>
                   <span className='mark-sec-muted font-display'>Статус пароля:</span>
