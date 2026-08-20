@@ -365,7 +365,7 @@ export const Home = () => {
               <ul className="undered-list-secrets mb-md">
                 <li className='flex-row-v3'>
                   <span className='mark-sec-muted font-display'>Клавіатура (Desktop):</span>
-                  <span className='mark-accent font-display'>{triggerType === "keyboard" ? "Комбінація клавіш CTRL+SHIFT" : "[ СЕКРЕТНИЙ ШОРТКАТ ]"}</span>
+                  <span className='mark-accent font-display'>{triggerType === "keyboard" && isEvent ? "Комбінація клавіш CTRL+SHIFT" : "[ СЕКРЕТНИЙ ШОРТКАТ ]"}</span>
                 </li>
                 <li className='flex-row-v3'>
                   <span className='mark-sec-muted font-display'>Мобільний тригер:</span>
