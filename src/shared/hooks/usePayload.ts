@@ -6,7 +6,7 @@ export const usePayload = () => {
     const [passKey, setPassKey] = useLocalStorage<string>("passKey", "");
     const [hash, setHash] = useLocalStorage<string>("hash", "");
     const [timeStamp, setTimeStamp] = useLocalStorage<string>("timeStamp", "");
-    const { triggerType } = useGlobalEvents();
+    const { triggerType, isEvent } = useGlobalEvents();
       
     const handleGenerate = () => {
       if (!passKey) {
@@ -17,7 +17,9 @@ export const usePayload = () => {
       }
     };
 
-    handleGenerate();
+    if (isEvent) {
+      handleGenerate();
+    } else null;
 
     const dataPayload = {
       passKey: passKey,
